@@ -2,7 +2,7 @@
 # 规则统计: 33
 # 规则来源: blackmatrix7/ios_rule_script
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Apple.yaml
-# 更新时间: 2026-12-05 16:22:32
+# 更新时间: 2026-12-06 16:07:02
 
 payload:
   - DOMAIN-KEYWORD,apple-support.akadns.net
